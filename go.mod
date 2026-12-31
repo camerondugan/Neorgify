@@ -1,6 +1,6 @@
 module Neorgify
 
-go 1.21.7
+go 1.25.0
 
 require (
 	github.com/charmbracelet/log v0.3.1
@@ -27,5 +27,5 @@ require (
 	github.com/wasilibs/go-re2 v1.4.1 // indirect
 	golang.org/x/exp v0.0.0-20240222234643-814bf88cf225 // indirect
 	golang.org/x/sys v0.13.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
